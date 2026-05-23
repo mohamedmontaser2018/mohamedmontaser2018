@@ -19,6 +19,12 @@ I build and support Oracle Fusion SCM solutions across implementation, integrati
 
 ## Featured Work
 
+### Enterprise Business Apps Suite
+Node.js and React suite for senior enterprise systems: CRM, project/resource planning, logistics tracking, HR/payroll operations, support desk, and document approvals.
+
+**Tech:** Node.js, Express, React, Vite, REST APIs, enterprise business workflows  
+**Repo:** https://github.com/mohamedmontaser2018/enterprise-business-apps-suite
+
 ### Senior Full-Stack Platforms Suite
 Node.js and React portfolio suite covering five senior product ideas: SaaS billing, B2B procurement marketplace, API gateway developer portal, warehouse management, and notification center.
 
