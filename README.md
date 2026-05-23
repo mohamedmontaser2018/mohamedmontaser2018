@@ -19,6 +19,12 @@ I build and support Oracle Fusion SCM solutions across implementation, integrati
 
 ## Featured Work
 
+### Senior Full-Stack Platforms Suite
+Node.js and React portfolio suite covering five senior product ideas: SaaS billing, B2B procurement marketplace, API gateway developer portal, warehouse management, and notification center.
+
+**Tech:** Node.js, Express, React, Vite, REST APIs, enterprise dashboard UX  
+**Repo:** https://github.com/mohamedmontaser2018/senior-fullstack-platforms-suite
+
 ### Enterprise E-Commerce Platform Suite
 Multi-framework e-commerce platform showing Node.js API, React storefront, Angular admin dashboard, ASP.NET Core order service, and Flutter mobile storefront in one enterprise architecture.
 
