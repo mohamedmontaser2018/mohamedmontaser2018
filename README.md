@@ -19,6 +19,18 @@ I build and support Oracle Fusion SCM solutions across implementation, integrati
 
 ## Featured Work
 
+### Enterprise SCM Control Tower
+Full-stack supply chain operations platform with Node.js API, dashboard UI, PostgreSQL schema, fulfillment risk scoring, tests, and architecture notes.
+
+**Tech:** Node.js, Express, PostgreSQL, JavaScript, REST APIs, Docker  
+**Repo:** https://github.com/mohamedmontaser2018/enterprise-scm-control-tower
+
+### Enterprise SaaS Admin RBAC
+Multi-tenant SaaS administration platform prototype with role-based access control, tenant isolation, audit logging, admin UI, schema design, and tests.
+
+**Tech:** Node.js, Express, PostgreSQL, RBAC, audit logging, Docker  
+**Repo:** https://github.com/mohamedmontaser2018/enterprise-saas-admin-rbac
+
 ### Oracle E-Commerce Operations Dashboard
 Operational dashboard concept for Oracle SCM-style e-commerce workflows, including order visibility, inventory status, fulfillment KPIs, exception monitoring, and service-level tracking.
 
