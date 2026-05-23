@@ -19,6 +19,12 @@ I build and support Oracle Fusion SCM solutions across implementation, integrati
 
 ## Featured Work
 
+### Regulated Industry Workflow Platform
+Node.js and React platform for regulated business workflows: FinTech expense management, hospital appointments and billing, learning management, and document governance.
+
+**Tech:** Node.js, Express, React, Vite, compliance workflow modeling, REST APIs  
+**Repo:** https://github.com/mohamedmontaser2018/regulated-industry-workflow-platform
+
 ### Enterprise Operations Workbench
 Node.js and React suite for enterprise business systems: CRM, project/resource planning, logistics tracking, HR/payroll operations, support desk, and document approvals.
 
