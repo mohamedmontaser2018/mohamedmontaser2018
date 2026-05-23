@@ -19,6 +19,12 @@ I build and support Oracle Fusion SCM solutions across implementation, integrati
 
 ## Featured Work
 
+### Enterprise E-Commerce Platform Suite
+Multi-framework e-commerce platform showing Node.js API, React storefront, Angular admin dashboard, ASP.NET Core order service, and Flutter mobile storefront in one enterprise architecture.
+
+**Tech:** Node.js, React, Angular, .NET, Flutter, REST APIs, e-commerce architecture  
+**Repo:** https://github.com/mohamedmontaser2018/enterprise-ecommerce-platform-suite
+
 ### Enterprise SCM Control Tower
 Full-stack supply chain operations platform with Node.js API, dashboard UI, PostgreSQL schema, fulfillment risk scoring, tests, and architecture notes.
 
