@@ -19,6 +19,12 @@ I build and support Oracle Fusion SCM solutions across implementation, integrati
 
 ## Featured Work
 
+### Enterprise Service Content Architecture Suite
+Node.js and React suite for Customer Service Management, Enterprise Content Management, Records Management, Enterprise Architecture, microservices commerce, and event-driven social platform scenarios.
+
+**Tech:** Node.js, Express, React, Vite, REST APIs, event-driven architecture, enterprise governance  
+**Repo:** https://github.com/mohamedmontaser2018/enterprise-service-content-architecture-suite
+
 ### Regulated Industry Workflow Platform
 Node.js and React platform for regulated business workflows: FinTech expense management, hospital appointments and billing, learning management, and document governance.
 
