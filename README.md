@@ -19,23 +19,23 @@ I build and support Oracle Fusion SCM solutions across implementation, integrati
 
 ## Featured Work
 
-### Enterprise Business Apps Suite
-Node.js and React suite for senior enterprise systems: CRM, project/resource planning, logistics tracking, HR/payroll operations, support desk, and document approvals.
+### Enterprise Operations Workbench
+Node.js and React suite for enterprise business systems: CRM, project/resource planning, logistics tracking, HR/payroll operations, support desk, and document approvals.
 
 **Tech:** Node.js, Express, React, Vite, REST APIs, enterprise business workflows  
-**Repo:** https://github.com/mohamedmontaser2018/enterprise-business-apps-suite
+**Repo:** https://github.com/mohamedmontaser2018/enterprise-operations-workbench
 
-### Senior Full-Stack Platforms Suite
-Node.js and React portfolio suite covering five senior product ideas: SaaS billing, B2B procurement marketplace, API gateway developer portal, warehouse management, and notification center.
+### Platform Services Command Center
+Node.js and React platform dashboard covering SaaS billing, B2B procurement marketplace, API gateway developer portal, warehouse management, and notification center.
 
 **Tech:** Node.js, Express, React, Vite, REST APIs, enterprise dashboard UX  
-**Repo:** https://github.com/mohamedmontaser2018/senior-fullstack-platforms-suite
+**Repo:** https://github.com/mohamedmontaser2018/platform-services-command-center
 
-### Enterprise E-Commerce Platform Suite
+### Enterprise Commerce Platform
 Multi-framework e-commerce platform showing Node.js API, React storefront, Angular admin dashboard, ASP.NET Core order service, and Flutter mobile storefront in one enterprise architecture.
 
 **Tech:** Node.js, React, Angular, .NET, Flutter, REST APIs, e-commerce architecture  
-**Repo:** https://github.com/mohamedmontaser2018/enterprise-ecommerce-platform-suite
+**Repo:** https://github.com/mohamedmontaser2018/enterprise-commerce-platform
 
 ### Enterprise SCM Control Tower
 Full-stack supply chain operations platform with Node.js API, dashboard UI, PostgreSQL schema, fulfillment risk scoring, tests, and architecture notes.
@@ -43,23 +43,23 @@ Full-stack supply chain operations platform with Node.js API, dashboard UI, Post
 **Tech:** Node.js, Express, PostgreSQL, JavaScript, REST APIs, Docker  
 **Repo:** https://github.com/mohamedmontaser2018/enterprise-scm-control-tower
 
-### Enterprise SaaS Admin RBAC
+### Tenant Access Control Platform
 Multi-tenant SaaS administration platform prototype with role-based access control, tenant isolation, audit logging, admin UI, schema design, and tests.
 
 **Tech:** Node.js, Express, PostgreSQL, RBAC, audit logging, Docker  
-**Repo:** https://github.com/mohamedmontaser2018/enterprise-saas-admin-rbac
+**Repo:** https://github.com/mohamedmontaser2018/tenant-access-control-platform
 
-### Oracle E-Commerce Operations Dashboard
+### SCM Commerce Operations Dashboard
 Operational dashboard concept for Oracle SCM-style e-commerce workflows, including order visibility, inventory status, fulfillment KPIs, exception monitoring, and service-level tracking.
 
 **Tech:** HTML, CSS, JavaScript, dashboard UX, SCM process design  
-**Repo:** https://github.com/mohamedmontaser2018/oracle-ecommerce-ops-dashboard
+**Repo:** https://github.com/mohamedmontaser2018/scm-commerce-operations-dashboard
 
-### Visual Builder SCM Request Portal
+### SCM Request Approval Portal
 Self-service SCM request portal concept for approvals, purchasing requests, service requests, and operational tracking. Designed to demonstrate Oracle Visual Builder-style business application thinking.
 
 **Tech:** HTML, CSS, JavaScript, Oracle VBCS-style UX, SCM workflow design  
-**Repo:** https://github.com/mohamedmontaser2018/visual-builder-scm-request-portal
+**Repo:** https://github.com/mohamedmontaser2018/scm-request-approval-portal
 
 ### Oracle Integration Cloud Case Studies
 Practical OIC integration notes and samples covering Fusion business events, AR receipt create/update flows, payload examples, error responses, and free trial setup guidance.
@@ -67,11 +67,11 @@ Practical OIC integration notes and samples covering Fusion business events, AR 
 **Tech:** OIC, Oracle Fusion REST APIs, JSON, CSV, integration documentation  
 **Repo:** https://github.com/mohamedmontaser2018/oracle-integration-cloud-case-studies
 
-### Oracle Fusion SCM Postman Workspace
+### Oracle Fusion SCM API Workspace
 Postman workspace for Oracle Fusion Order Management API exploration, including reusable environment variables and request examples for learning and testing integrations.
 
 **Tech:** Postman, Oracle Fusion REST APIs, API testing  
-**Repo:** https://github.com/mohamedmontaser2018/oracle-fusion-scm-postman-workspace
+**Repo:** https://github.com/mohamedmontaser2018/oracle-fusion-scm-api-workspace
 
 ### Voice AI Agent
 TypeScript-based voice automation project exploring conversational AI workflows and task execution.
